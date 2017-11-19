@@ -7,9 +7,9 @@ The RadiusSTG is a breathtaking breakthrough on Shooting Gaming. It consists of 
 2.1. Normal Enemies  
 2.2. Bosses  
 ### Entities
-1. Bullets
-1.1 Normal Bullets
-1.2 Missiles
+1. Bullets  
+1.1 Normal Bullets  
+1.2 Missiles  
 1.3 Lasers    
 2. Items  
 2.1 Buff Items  
